@@ -1,0 +1,239 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 1150px;
+    height: 716px;
+    padding: 16px;
+    background: white;
+    overflow: hidden;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.left-panel {
+    width: 736px;
+    height: 627px;
+    position: relative;
+    background: rgba(236, 232, 232, 0.50);
+    overflow: hidden;
+    border-radius: 5px;
+    outline: 1px #D9D9D9 solid;
+    outline-offset: -1px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.main-image {
+    width: 720px;
+    height: 480px;
+}
+
+.image-wrapper {
+    position: relative;
+    width: 736px;
+    height: 496px;
+    border-radius: 5px;
+}
+
+.icon-container {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    opacity: 0.75;
+}
+
+.icon {
+    width: 33.33px;
+    height: 33.33px;
+    outline: 2px rgba(0, 0, 0, 0.20) solid;
+    outline-offset: -1px;
+    background: #D9D9D9;
+}
+
+.thumbnail-container {
+    display: flex;
+    padding: 8px;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.thumbnail {
+    width: 100px;
+    height: 100px;
+    border-radius: 5px;
+    border: 1px #8C8C8C solid;
+    position: relative;
+}
+.right-panel {
+    width: 382px;
+    height: 486px;
+    padding: 0 8px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.item-details {
+    background: white;
+    border-radius: 5px;
+    outline: 1px #D9D9D9 solid;
+    outline-offset: -1px;
+    display: flex;
+    flex-direction: column;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+}
+
+.item-name {
+    color: #5C5C5C;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.add-to-cart {
+    padding: 8px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 24px;
+}
+
+.cart-icon {
+    width: 22px;
+    height: 22px;
+    outline: 3px #0464BE solid;
+    outline-offset: -1.50px;
+}
+.divider{
+    width: 100%;
+    height: 0.1px;
+    border: none;
+    border-top: 1px solid rgba(217, 217, 217, 0.5);
+    margin-top:16px;
+}
+.item-description {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-left: 40px;
+}
+
+.item-views,
+.item-date {
+    color: #8C8C8C;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.item-price-container {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.item-price-label {
+    color: #0464BE;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.item-price {
+    color: rgba(0, 0, 0, 0.90);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.seller-info {
+    display: flex;
+    padding: 16px;
+    background: white;
+    border-radius: 5px;
+    outline: 1px #D9D9D9 solid;
+    outline-offset: -1px;
+    gap: 140px;
+}
+
+.contact-seller {
+    padding: 16px;
+    background: white;
+    border-radius: 5px;
+    outline: 1px #D9D9D9 solid;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-picture {
+    width: 64px;
+    height: 64px;
+    background: #D9D9D9;
+    border-radius: 9999px;
+    margin-bottom: 8px;
+}
+
+.contact-details {
+    padding-left: 12px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.contact-name {
+    color: black;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.view-products {
+    color: black;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.show-contact {
+    width: 200px;
+    padding: 8px;
+    background: #0A59BF;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+
+.show-icon {
+    width: 16px;
+    height: 16px;
+    background: #FEFEFE;
+}
+.show-text {
+    color: #ffff;
+    font-size:15px ;
+    margin-left: 30px;
+}
